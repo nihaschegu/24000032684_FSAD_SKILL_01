@@ -1,0 +1,2 @@
+This is the first skill experiment from the subject Full Stack Application and Development 
+The experiment shows the basic usage of Git commands and push the code into the github
